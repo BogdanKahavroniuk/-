@@ -1,0 +1,31 @@
+# Core ML framework
+tensorflow==2.15.0
+
+# Jupyter environment
+jupyter
+notebook
+ipykernel
+
+# Visualization
+matplotlib
+seaborn
+
+# Numeric computing
+numpy
+pandas
+
+# Image processing
+Pillow
+
+# TQDM progress bar
+tqdm
+
+# For saving/loading models
+h5py
+
+# For GPU support (optional, if Docker has CUDA)
+# tensorflow-gpu==2.15.0
+
+# System helpers
+six
+protobuf
